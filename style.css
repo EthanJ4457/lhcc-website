@@ -6,6 +6,7 @@
 	--forest: #29443a;
 	--sage: #b7c8b9;
 	--line: rgba(28, 42, 38, 0.2);
+	--secondary-gradient: linear-gradient(90deg, rgba(31, 47, 42, 0.72), rgba(31, 47, 42,.14) 75%), linear-gradient(180deg, rgba(31, 47, 42,.3) 0%, rgba(31, 47, 42,.12) 30%, rgba(31, 47, 42,.18) 100%);
 }
 
 * { box-sizing: border-box; }
@@ -53,7 +54,7 @@ a { color: inherit; }
 .hero-image { position: absolute; inset: 0; background: linear-gradient(120deg, #486458, #9da991 54%, #d6cdbb); }
 .hero-image::before, .hero-image::after { content: ""; position: absolute; border-radius: 50%; filter: blur(1px); }
 .hero-image::before { width: 42vw; height: 42vw; right: 7%; top: 12%; background: radial-gradient(circle at 40% 35%, rgba(255,248,215,.95), rgba(255,241,190,.1) 52%, transparent 68%); }
-.hero-image::after { width: 35vw; height: 70%; left: 8%; bottom: -16%; background: linear-gradient(70deg, rgba(20,43,35,.75), rgba(53,79,64,.15)); transform: rotate(12deg); }
+.hero-image::after { width: 35vw; height: 42vw; left: 8%; bottom: -16%; background: linear-gradient(70deg, rgba(20,43,35,.75), rgba(53,79,64,.15)); transform: rotate(12deg); }
 .hero-wash { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(15,34,28,.72), rgba(15,34,28,.14) 75%), linear-gradient(180deg, rgba(15,34,28,.3) 0%, rgba(15,34,28,.12) 30%, rgba(15,34,28,.18) 100%); }
 .hero-content { position: relative; z-index: 1; max-width: 48rem; margin-left: clamp(2rem, 6vw, 7rem); padding-top: 5rem; animation: rise-in .8s ease both; }
 .eyebrow { margin: 0 0 1.3rem; font: 0.7rem Arial, sans-serif; text-transform: uppercase; letter-spacing: .18em; }
@@ -312,13 +313,21 @@ h1 { margin: 0; font-size: clamp(3.6rem, 8vw, 7.4rem); }
 	color: #b42318;
 }
 .about-hero {
+	position: relative;
+	overflow: hidden;
 	padding: 11rem 0 5rem;
-	background: linear-gradient(135deg, rgba(34,52,46,0.92), rgba(129,146,125,0.78));
+	/* background: linear-gradient(135deg, rgba(34,52,46,0.92), rgba(129,146,125,0.78)); */
+	background: var(--gradient);
 	color: #fff;
 }
-.about-hero-inner {
+.about-image { position: absolute; z-index: 0; inset: 0; background: linear-gradient(120deg, #486458, #9da991 54%, #d6cdbb); }
+.about-wash { position: absolute; inset: 0; background: var(--secondary-gradient); }
+
+/* .about-hero-inner {
 	max-width: 58rem;
-}
+} */
+.about-hero-inner { position: relative; z-index: 1; max-width: 58rem; margin-left: clamp(2rem, 6vw, 7rem); padding-top: 5rem; animation: rise-in .8s ease both; }
+
 .about-hero h1 {
 	margin: 0;
 	max-width: 45rem;
