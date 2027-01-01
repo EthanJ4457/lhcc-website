@@ -1,0 +1,27 @@
+.inner-page {
+min-height: 100vh; padding: 8rem 0 6rem; background: linear-gradient(135deg, var(--cream), var(--paper));
+}
+
+.inner-page .eyebrow {
+color: var(--forest);
+}
+
+.inner-page h1 {
+max-width: 52rem; margin: 0 0 1.5rem; color: var(--forest); font-size: clamp(3.5rem, 8vw, 7rem);
+}
+
+.inner-page-copy {
+max-width: 38rem; margin: 0 0 2.5rem; color: var(--muted); font-size: 1.2rem;
+}
+
+.inner-page-panel {
+max-width: 48rem; padding: 2rem; border-left: 3px solid var(--forest); background: rgba(255, 255, 255, .45);
+}
+
+.inner-page-panel h2 {
+margin-top: 0; font-size: clamp(2rem, 4vw, 3.5rem);
+}
+
+.inner-page-panel p:last-child {
+margin-bottom: 0; color: var(--muted);
+}

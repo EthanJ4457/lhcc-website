@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Photos of Living Hope Community Church Durham and our church family.">
+	<meta name="theme-color" content="#1f2f26">
+	<meta property="og:image" content="images/LHCC-group-photo.jpeg">
+	<title>Gallery | Living Hope Community Church</title>
+	<link rel="icon" type="image/png" href="images/LHCC.png">
+	<link rel="shortcut icon" href="images/LHCC.png" type="image/png">
+	<link rel="apple-touch-icon" href="images/LHCC.png">
+	<link rel="stylesheet" href="style.css">
+	<link rel="stylesheet" href="styles/gallery.css">
+</head>
+<body class="site-inner gallery-page-body">
+	<header class="site-header">
+		<a class="brand" href="index.html" aria-label="Living Hope Community Church home">
+			<img src="images/LHCC.png" alt="" class="brand-logo" aria-hidden="true">
+			<span>Living Hope<br><small>Community Church Durham</small></span>
+		</a>
+		<button class="menu-toggle" type="button" aria-expanded="true" aria-controls="site-nav">Menu</button>
+		<nav id="site-nav" class="site-nav" aria-label="Main navigation">
+			<a href="index.html">Home</a>
+			<a href="About-Us.html">About Us</a>
+			<a href="Visiting.html">I'm New</a>
+			<a href="Connect.html">Connect</a>
+			<a href="Gallery.html" aria-current="page">Gallery</a>
+			<a href="Sermons.html">Sermons</a>
+			<a href="Give.html">Give</a>
+		</nav>
+	</header>
+
+	<section class="gallery-welcome-hero about-hero" aria-labelledby="gallery-welcome-title">
+		<div class="section-shell gallery-welcome-inner about-hero-inner">
+			<p class="eyebrow">Life at Living Hope</p>
+			<h1 id="gallery-welcome-title">Our church, together.</h1>
+			<p>A glimpse of our church home and the people who make it a community.</p>
+		</div>
+	</section>
+
+	<main class="gallery-page-main">
+		<section class="gallery-board" aria-labelledby="gallery-title">
+			<div class="gallery-board-heading">
+				<h1 id="gallery-title">Life at Living Hope</h1>
+				<div class="gallery-toolbar">
+					<div class="gallery-filters" role="group" aria-label="Filter gallery by event">
+						<button class="gallery-filter is-active" type="button" data-filter="all" aria-pressed="true">View all</button>
+						<button class="gallery-filter" type="button" data-filter="women" aria-pressed="false">Women's Coffee Chat</button>
+						<button class="gallery-filter" type="button" data-filter="men" aria-pressed="false">Kingdom Men</button>
+						<button class="gallery-filter" type="button" data-filter="aya" aria-pressed="false">Anchored Young Adults</button>
+						<button class="gallery-filter" type="button" data-filter="sunday-service" aria-pressed="false">Sunday Service</button>
+						<button class="gallery-filter" type="button" data-filter="events" aria-pressed="false">Events</button>
+						<button class="gallery-filter" type="button" data-filter="baptism" aria-pressed="false">Baptism</button>
+						
+					</div>
+					<p class="gallery-count" id="gallery-count" aria-live="polite">Showing 20 items</p>
+				</div>
+			</div>
+			<div class="gallery-grid">
+				<!-- Women -->
+				<img class="gallery-photo" src="images/wcc-1.jpeg" alt="Women's Coffee Chat image 1" data-category="women">
+				<img class="gallery-photo" src="images/wwc-2.jpeg" alt="Women's Coffee Chat image 2" data-category="women">
+
+				<!-- Men -->
+				<img class="gallery-photo" src="images/men-1.jpeg" alt="Kingdom Men image 1" data-category="men">
+				<img class="gallery-photo" src="images/men-2.jpeg" alt="Kingdom Men image 2" data-category="men">
+				<img class="gallery-photo" src="images/men-3.jpeg" alt="Kingdom Men image 3" data-category="men">
+				<img class="gallery-photo" src="images/men-4.jpeg" alt="Kingdom Men image 4" data-category="men">
+				<img class="gallery-photo" src="images/men-5.jpeg" alt="Kingdom Men image 5" data-category="men">
+				<img class="gallery-photo" src="images/men-6.jpeg" alt="Kingdom Men image 6" data-category="men">
+
+				<!-- Anchored Young Adults -->
+				<img class="gallery-photo" src="images/aya-1.jpeg" alt="Anchored Young Adults image 1" data-category="aya">
+
+				<!-- Sunday Service -->
+				<img class="gallery-photo" src="images/church-1.jpeg" alt="Sunday Service image 1" data-category="sunday-service">
+				<img class="gallery-photo" src="images/church-2.jpeg" alt="Sunday Service image 2" data-category="sunday-service">
+				<img class="gallery-photo" src="images/church-3.jpeg" alt="Sunday Service image 3" data-category="sunday-service">
+				<img class="gallery-photo" src="images/church-4.jpeg" alt="Sunday Service image 4" data-category="sunday-service">
+				<img class="gallery-photo" src="images/church-5.jpeg" alt="Sunday Service image 5" data-category="sunday-service">
+				<img class="gallery-photo" src="images/church-6.jpeg" alt="Sunday Service image 6" data-category="sunday-service">
+
+				<!-- Events -->
+				<img class="gallery-photo" src="images/event-1.jpeg" alt="Events image 1" data-category="events">
+				<img class="gallery-photo" src="images/event-2.jpeg" alt="Events image 2" data-category="events">
+				<img class="gallery-photo" src="images/event-3.jpeg" alt="Events image 3" data-category="events">
+				<img class="gallery-photo" src="images/event-4.jpeg" alt="Events image 4" data-category="events">
+
+				<!-- Baptism -->
+				<figure class="gallery-video" data-category="baptism">
+					<iframe
+						title="Gaston Paquette Baptism"
+						src="https://www.youtube.com/embed/tL0-nvlA7aQ?si=1CAebpR_hqVAXEPb"
+						loading="lazy"
+						referrerpolicy="strict-origin-when-cross-origin"
+						allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+						allowfullscreen></iframe>
+					<figcaption>Gaston Paquette Baptism</figcaption>
+					<a class="gallery-video-link" href="https://www.youtube.com/watch?v=tL0-nvlA7aQ" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+				</figure>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="section-shell footer-grid">
+			<div>
+				<p class="footer-title">Living Hope<br>Community Church</p>
+				<p>Durham Region<br>209 Cochrane St.<br>Whitby, ON L1N 5H9</p>
+			</div>
+			<div>
+				<p class="footer-title">Connect</p>
+				<div class="connect-list">
+					<p>Pastor Mark Jallim<br><a href="tel:+13652758863">365-275-8863</a><br>lhcc.pastormarkj@gmail.com</p>
+					<p>Sydel D’Souza<br><a href="mailto:lhcc.sydeldsouza@gmail.com">lhcc.sydeldsouza@gmail.com</a></p>
+				</div>
+			</div>
+			<div>
+				<p class="footer-title">Follow</p>
+				<div class="social-links">
+					<a class="social-btn social-youtube" href="https://www.youtube.com/@LHCC./featured" target="_blank" rel="noopener noreferrer">YouTube</a>
+					<a class="social-btn social-facebook" href="https://www.facebook.com/LHCCdurham" target="_blank" rel="noopener noreferrer">Facebook</a>
+					<a class="social-btn social-instagram" href="https://www.instagram.com/lhccdurham/" target="_blank" rel="noopener noreferrer">Instagram</a>
+					<a class="social-btn social-spotify" href="https://open.spotify.com/show/3tZeYsOISbTUh9yMexDvFs" target="_blank" rel="noopener noreferrer">Spotify</a>
+				</div>
+			</div>
+			<div>
+				<p class="footer-title">Explore</p>
+				<p><a href="index.html">Home</a><br>
+				<a href="About-Us.html">About Us</a><br>
+				<a href="Visiting.html">I'm New</a><br>
+				<a href="Connect.html">Connect</a><br>
+				<a href="Gallery.html" aria-current="page">Gallery</a><br>
+				<a href="Sermons.html">Sermons</a><br>
+				<a href="Give.html">Give</a><br></p>
+			</div>
+		</div>
+		<div class="section-shell footer-bottom">
+			<span>© 2026 Living Hope Community Church</span>
+			<a href="index.html">Return to main page</a>
+		</div>
+	</footer>
+	<script src="code.js"></script>
+</body>
+</html>

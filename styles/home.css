@@ -1,0 +1,212 @@
+.hero {
+position: relative; min-height: min(820px, 100vh); color: #fff; display: flex; align-items: flex-end; padding: clamp(7rem, 15vh, 11rem) clamp(1.25rem, 9vw, 9rem) clamp(4rem, 10vh, 8rem); overflow: hidden;
+}
+
+.hero-image {
+position: absolute; inset: 0; background: linear-gradient(120deg, #486458, #9da991 54%, #d6cdbb);
+}
+
+.hero-image::before, .hero-image::after {
+content: ""; position: absolute; border-radius: 50%; filter: blur(1px);
+}
+
+.hero-image::before {
+width: 42vw; height: 42vw; right: 7%; top: 12%; background: radial-gradient(circle at 40% 35%, rgba(255,248,215,.95), rgba(255,241,190,.1) 52%, transparent 68%);
+}
+
+.hero-image::after {
+width: 35vw; height: 42vw; left: 8%; bottom: -16%; background: linear-gradient(70deg, rgba(20,43,35,.75), rgba(53,79,64,.15)); transform: rotate(12deg);
+}
+
+.hero-wash {
+position: absolute; inset: 0; background: var(--hero-wash);
+}
+
+.hero-content {
+position: relative; z-index: 1; max-width: 48rem; margin-left: clamp(2rem, 6vw, 7rem); padding-top: 5rem; animation: rise-in .8s ease both;
+}
+
+.hero-copy {
+max-width: 31rem; margin: 2rem 0; font-size: clamp(1rem, 1.5vw, 1.25rem);
+}
+
+.intro {
+padding: clamp(5rem, 12vw, 10rem) 0; text-align: center;
+}
+
+.intro h2 {
+max-width: 57rem; margin: auto; font-size: clamp(2.3rem, 5vw, 4.7rem);
+}
+
+.intro > p:last-child {
+max-width: 33rem; margin: 1.7rem auto 0; color: var(--muted); font-size: 1.05rem;
+}
+
+.intro-rule {
+width: 3rem; height: 1px; margin: 2.4rem auto 0; background: var(--ink);
+}
+
+.visit {
+position: relative;
+	display: grid;
+	grid-template-columns: 1.15fr .85fr;
+	gap: 0rem;
+	align-items: center;
+	padding: 6rem 0 8rem;
+	padding-left: 0;
+	background:
+		linear-gradient(120deg, rgba(22, 39, 33, 0.82), rgba(22, 39, 33, 0.7)),
+		url('../images/Blurred Church Inside.jpeg') center/cover no-repeat;
+	color: #fff;
+	width: 100%;
+	max-width: 100%;
+	margin-left: 0;
+}
+
+.visit > * {
+width: min(100% - 2.5rem, 74rem);
+	margin: 0 auto;
+}
+
+.visit h2 {
+margin: 0; font-size: clamp(3rem, 6vw, 6rem);
+}
+
+.service-card {
+position: relative;
+	display: grid;
+	grid-template-columns: minmax(0, 1.25fr) minmax(0, 1.25fr);
+	gap: 0rem;
+	padding: 1rem;
+	background: rgba(32, 46, 42, 0.87);
+	color: #fff;
+	overflow: hidden;
+}
+
+.service-card > * {
+position: relative; z-index: 1;
+}
+
+.service-details {
+display: flex; flex-direction: column; justify-content: center;
+}
+
+.service-label {
+margin-top: 0; color: rgba(246, 244, 234, 0.8); font: 700 .8rem Arial, sans-serif; text-transform: uppercase; letter-spacing: .11em;
+}
+
+.service-time {
+font-size: 1.5rem; line-height: 1.1;
+}
+
+.service-time strong {
+font-size: 3.2rem; font-weight: 400;
+}
+
+.text-link {
+display: inline-block;
+	margin-top: 1.2rem;
+	text-decoration: none;
+	border-bottom: 1px solid rgba(255,255,255,.6);
+	width: fit-content;
+}
+
+.latest-video {
+display: flex;
+	flex-direction: column;
+	gap: 0.9rem;
+	justify-content: center;
+}
+
+.video-thumb {
+position: relative;
+	width: 100%;
+	aspect-ratio: 16 / 10;
+	max-height: 22rem;
+	border-radius: 0.9rem;
+	border: 1px solid rgba(255,255,255,0.25);
+	overflow: hidden;
+	background: rgba(13, 25, 22, 0.72);
+}
+
+.video-thumb iframe {
+width: 100%;
+	height: 100%;
+	display: block;
+	border: 0;
+}
+
+.play-badge {
+position: absolute;
+	inset: 0;
+	display: none;
+	place-items: center;
+	font-size: 2.1rem;
+	color: #fff;
+	background: rgba(17, 28, 24, 0.18);
+}
+
+.latest-video-copy {
+margin-bottom: 0.25rem;
+}
+
+.latest-video-copy p {
+margin: 0;
+	font: .7rem Arial, sans-serif;
+	letter-spacing: .16em;
+	text-transform: uppercase;
+	color: rgba(255,255,255,0.82);
+}
+
+.watch-link {
+color: #fff;
+	text-decoration: underline;
+	text-decoration-thickness: 2px;
+	text-underline-offset: 0.2rem;
+	font: 700 .72rem Arial, sans-serif;
+	letter-spacing: .12em;
+	text-transform: uppercase;
+}
+
+.watch-link:hover, .watch-link:focus-visible {
+opacity: 0.9;
+}
+
+.scripture {
+padding: 3rem 0; background: var(--sage);
+}
+
+.scripture-inner {
+max-width: 54rem; text-align: center;
+}
+
+.quote-mark {
+margin: 0; font-size: 5rem; line-height: .6;
+}
+
+blockquote {
+margin: 1rem 0; font-size: clamp(1.7rem, 3.5vw, 3.1rem); line-height: 1.1;
+}
+
+cite {
+font: .7rem Arial, sans-serif; text-transform: uppercase; letter-spacing: .15em; font-style: normal;
+}
+
+@media (max-width: 700px) {
+.hero {
+min-height: 720px; padding-top: 9rem;
+}
+
+.hero-content {
+margin-left: 0; max-width: 100%;
+}
+
+.visit {
+grid-template-columns: 1fr; gap: 2.5rem;
+}
+
+.service-card {
+grid-template-columns: 1fr; padding: 1.75rem;
+}
+
+}

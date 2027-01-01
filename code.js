@@ -8,6 +8,33 @@ if (menuToggle && siteNav) {
 	});
 }
 
+const galleryFilters = document.querySelectorAll(".gallery-filter");
+const galleryItems = document.querySelectorAll(".gallery-photo, .gallery-video");
+const galleryCount = document.querySelector("#gallery-count");
+
+if (galleryFilters.length && galleryItems.length && galleryCount) {
+	galleryFilters.forEach((filterButton) => {
+		filterButton.addEventListener("click", function () {
+			const selectedCategory = this.dataset.filter;
+			let visibleCount = 0;
+
+			galleryFilters.forEach((button) => {
+				const isActive = button === this;
+				button.classList.toggle("is-active", isActive);
+				button.setAttribute("aria-pressed", String(isActive));
+			});
+
+			galleryItems.forEach((item) => {
+				const isVisible = selectedCategory === "all" || item.dataset.category === selectedCategory;
+				item.hidden = !isVisible;
+				visibleCount += Number(isVisible);
+			});
+
+			galleryCount.textContent = `Showing ${visibleCount} ${visibleCount === 1 ? "item" : "items"}`;
+		});
+	});
+}
+
 const guestSelect = document.querySelector("#guest-speaker-select");
 const guestResults = document.querySelector("#guest-speaker-results");
 

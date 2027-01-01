@@ -1,0 +1,140 @@
+.visit-page-body {
+background: var(--paper);
+}
+
+.visit-page-main {
+background: var(--paper);
+}
+
+.visit-page-intro {
+padding-top: 5rem;
+}
+
+.visit-page-intro-copy {
+max-width: 48rem;
+}
+
+.visit-page-intro h2 {
+margin: 0 0 1rem;
+	font-size: clamp(2.2rem, 4vw, 4rem);
+	line-height: 1.02;
+	letter-spacing: -0.035em;
+}
+
+.visit-page-intro p {
+margin: 0;
+	color: var(--muted);
+	font-size: 1.08rem;
+}
+
+.visit-page-cards {
+display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 1.5rem;
+	padding-top: 3rem;
+}
+
+.visit-info-card {
+padding: 1.6rem;
+	border: 1px solid var(--line);
+	background: rgba(255,255,255,0.55);
+	box-shadow: 0 12px 28px rgba(24,39,35,0.04);
+}
+
+.visit-info-card .eyebrow {
+color: var(--forest);
+	margin-bottom: 0.9rem;
+}
+
+.visit-info-card h3 {
+margin: 0 0 0.8rem;
+	font-size: 1.55rem;
+	line-height: 1.1;
+	color: var(--forest);
+}
+
+.visit-info-card p, .visit-info-card span {
+margin: 0;
+	color: var(--muted);
+}
+
+.visit-address {
+display: flex;
+	flex-direction: column;
+	gap: 0.25rem;
+	margin-top: 1.2rem;
+	padding-top: 1rem;
+	border-top: 1px solid rgba(41,68,58,0.12);
+	font: 700 0.8rem Arial, sans-serif;
+	letter-spacing: 0.04em;
+	color: var(--forest);
+}
+
+.visit-links {
+display: flex;
+	flex-wrap: wrap;
+	gap: 0.75rem;
+	margin-top: 1.5rem;
+}
+
+.button-light-passive {
+border-color: rgba(41,68,58,0.25);
+	color: var(--forest);
+	background: rgba(41,68,58,0.04);
+}
+
+.button-light-passive:hover, .button-light-passive:focus-visible {
+background: var(--forest);
+	color: #fff;
+}
+
+.visit-page-callout {
+margin-top: 4rem;
+	padding: 4rem 0;
+	background: linear-gradient(135deg, rgba(35,55,48,0.96), rgba(90,110,101,0.72));
+	color: #fff;
+}
+
+.visit-page-callout-inner {
+display: grid;
+	grid-template-columns: 0.9fr 1.1fr;
+	gap: 2rem;
+	align-items: center;
+}
+
+.visit-page-callout h2 {
+margin: 0;
+	font-size: clamp(2rem, 4vw, 4rem);
+	line-height: 1.02;
+	letter-spacing: -0.035em;
+}
+
+.visit-callout-details {
+display: flex;
+	flex-direction: column;
+	gap: 0.9rem;
+}
+
+.visit-callout-details p, .visit-callout-details a {
+margin: 0;
+	color: rgba(255,255,255,0.9);
+}
+
+.visit-callout-details a {
+text-decoration: none;
+	font-weight: 700;
+}
+
+@media (max-width: 900px) {
+.visit-page-cards, .visit-page-callout-inner {
+grid-template-columns: 1fr;
+}
+
+}
+
+@media (max-width: 700px) {
+.visit-page-cards {
+grid-template-columns: 1fr;
+}
+
+}
